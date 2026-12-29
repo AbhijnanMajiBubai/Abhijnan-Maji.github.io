@@ -6,7 +6,7 @@ This portfolio presents my research on mixed traffic, driving behavior and proac
 
 Open `index.html` in a browser. The portrait, conference photographs, CV, vehicle artwork, CSS and JavaScript are embedded. No packages, build tools or separate images are needed. External links, message delivery and GitHub publishing require internet access.
 
-The slideshow advances every six seconds and repeats. Use the arrows to review individual photographs. **Pause motion** stops the gallery and road traffic. **Play motion** restarts both. The page starts paused when the device requests reduced motion.
+The slideshow advances every six seconds and repeats. Use the arrows to review individual photographs. **Pause motion** pauses the gallery, road traffic and drone footage. **Play motion** restarts both. The page starts paused when the device requests reduced motion.
 
 ## Publish on GitHub Pages
 
@@ -36,7 +36,7 @@ Always start with **Open GitHub version** to load the latest published source. S
 
 - `Set tagline to I read, learn, code, write, and 🔄`
 - `Set research title to Proactive safety assessment at roundabouts`
-- `Set caption 1 to Presenting my research at IIT Roorkee.`
+- `Set caption 1 to TRB Annual Meeting · Washington, DC`
 - `Replace "existing phrase" with "new phrase"`
 - `Add award: Year and award title | Description`
 - `Add publication: Authors (year) | Paper title | Journal | DOI`
@@ -49,11 +49,18 @@ Review the draft and select **Publish to GitHub**. The editor handles the commit
 
 The conference photographs were supplied by Abhijnan Maji and feature TRB, WCTR, RSS, CTRG, TIPCE, EASTS and the Safe System workshop at NIT Warangal. The portrait comes from his LinkedIn profile. The page uses system fonts and original SVG artwork.
 
-Use **Conference gallery** in the editor to add photos or replace the gallery. Select your photos, assign an event and caption to each, then apply the changes. Use **Change a journal cover** to add or replace cover images for individual publications. Preview the downloaded draft before publishing. To change the portrait, replace the JPEG data URL on the image with class `photo`. The slides use class `slide`. The CV is embedded in the download link as a PDF data URL.
+Use **Conference gallery** in the editor to add photos or replace the gallery. Select your photos, assign an event and location to each, then apply the changes. Use **Change a journal cover** to add or replace cover images for individual publications. Preview the downloaded draft before publishing. To change the portrait, replace the JPEG data URL on the image with class `photo`. The slides use class `slide`. The CV is embedded in the download link as a PDF data URL.
 
 
 ## Publication images
 
-General journal covers identify the publication and may represent other issues. The Transportation Research Record images correspond to volume 2679, issues 10 and 12. Canadian Journal of Civil Engineering uses its journal artwork. The EASTS and European Transport papers show their first pages. The publisher and rights holder retain their respective rights.
+General journal covers identify the publication and may represent other issues. The Transportation Research Record images correspond to volume 2679, issues 10 and 12. The Canadian Journal of Civil Engineering entries use a custom bridge illustration with the journal title. This is a representative graphic, not an official issue cover. The EASTS and European Transport papers show their first pages. The publisher and rights holder retain their respective rights.
 
 Sources include [Elsevier](https://www.sciencedirect.com/), [Springer](https://link.springer.com/journal/40890), [SAGE](https://journals.sagepub.com/home/trr), [Bina Marga library](https://binamarga.pu.go.id/perpustakaan/), [Canadian Science Publishing](https://cdnsciencepub.com/journal/cjce), [J-STAGE](https://www.jstage.jst.go.jp/article/easts/16/0/16_PP4059/_article/-char/en) and [European Transport](https://istiee.unict.it/issues/88-2022).
+
+
+## Research and education media
+
+The Research section uses the full duration of the supplied roundabout video, encoded as a silent 720p MP4. The clip loops when visible, with native playback controls. Reduced motion disables automatic playback. No external player, separate video file or image folder is needed.
+
+The Education section pairs each degree with the corresponding campus photograph. The supervisor portrait, campus images and footage were supplied by Abhijnan Maji. The private editor shows a still preview of the field video. Open the downloaded page to test playback.
