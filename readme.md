@@ -32,7 +32,7 @@ Open the separate **editor.html** file from your computer in a browser. The edit
 
 ### Future changes
 
-Always start with **Open GitHub version** to load the latest published source. Send one command at a time. Replace the examples with your own information.
+Always start with **Open GitHub version** to load the latest published source. Use the update forms or send one command at a time. Replace the examples with your own information.
 
 - `Set tagline to I read, learn, code, write, and 🔄`
 - `Set research title to Proactive safety assessment at roundabouts`
@@ -41,15 +41,27 @@ Always start with **Open GitHub version** to load the latest published source. S
 - `Add award: Year and award title | Description`
 - `Add publication: Authors (year) | Paper title | Journal | DOI`
 - `Add conference: Complete citation and presentation status`
+- `Add patent: Title | Number, status and year | Description`
 - `Undo`
 
 Review the draft and select **Publish to GitHub**. The editor handles the commit. If someone changed the online file, save a local copy of your draft, reopen the latest version and reapply your edits. Branch protection or insufficient permissions may prevent publishing. Use **Download index.html** to save a draft without publishing. Unsaved edits disappear when the editor closes.
+
+## CV and content updates
+
+Open the latest GitHub version in the private editor. Use **Update your portfolio**, review the draft and choose **Publish to GitHub**. The editor creates a commit after confirmation. A local change alone does not alter the deployed website.
+
+- **Embedded CV** — Choose a PDF, click **Replace CV**, then **Download draft CV** to check the file. Publish to make the new PDF available. Earlier downloads and older commits retain their original copies.
+- **Permanent CV link** — For automatic future CV updates, publish the revised site with a stable public HTTPS link using **Use public link**. Replace the PDF at that same address whenever needed. Check access in a signed-out browser. The online button opens the linked file. Offline copies use the embedded PDF, which is still in the public HTML. To refresh the offline PDF without losing the link, replace the PDF first, then reapply the link before publishing.
+- **Awards, papers and patents** — Choose the entry type, fill in the fields and select **Add to draft**. Publication, conference and patent totals update with the entries. The editor does not extract these records from a CV.
+- **Images** — Use the profile and campus photo controls, conference gallery or journal cover selector.
+- **Research videos** — Select an existing video to replace or add a new clip. Use short browser-compatible H.264 MP4 files. The first video plays automatically when visible unless motion is paused. Additional videos play on request. Embedded files increase page size. The editor does not compress videos.
+- **Undo** — Reverts up to five recent changes within the current editing session.
 
 ## Photo credits and maintenance
 
 The conference photographs were supplied by Abhijnan Maji and feature TRB, WCTR, RSS, CTRG, TIPCE, EASTS and the Safe System workshop at NIT Warangal. The portrait comes from his LinkedIn profile. The page uses system fonts and original SVG artwork.
 
-Use **Conference gallery** in the editor to add photos or replace the gallery. Select your photos, assign an event and location to each, then apply the changes. Use **Change a journal cover** to add or replace cover images for individual publications. Preview the downloaded draft before publishing. To change the portrait, replace the JPEG data URL on the image with class `photo`. The slides use class `slide`. The CV is embedded in the download link as a PDF data URL.
+Use **Conference gallery** in the editor to add photos or replace the gallery. Select your photos, assign an event and location to each, then apply the changes. Use **Change a journal cover** to add or replace cover images for individual publications. Preview the downloaded draft before publishing. Use **Profile, supervisor and campus photos** for portrait updates.
 
 
 ## Publication images
