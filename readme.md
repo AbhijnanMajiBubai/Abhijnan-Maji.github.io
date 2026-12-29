@@ -1,34 +1,59 @@
-# Abhijnan Maji | Road Traffic Safety
+# Abhijnan Maji | Road traffic safety
 
-Academic portfolio of Abhijnan Maji, Prime Minister Research Fellow and Ph.D. candidate in Transportation Engineering at IIT Roorkee.
+This portfolio presents my research on mixed traffic, driving behavior and proactive safety assessment at roundabouts. It includes journal articles, conference work, teaching, awards and a downloadable CV.
 
-The site covers roundabout safety, vehicle trajectories, traffic conflicts and microsimulation. It includes publications, education, awards, teaching experience and a downloadable CV.
+## Preview the site
 
-## Preview locally
+Open `index.html` in a browser. The portrait, conference photographs, CV, vehicle artwork, CSS and JavaScript are embedded. No packages, build tools or separate images are needed. External links, message delivery and GitHub publishing require internet access.
 
-Open `index.html` in a browser. The portrait, CV, illustrations, styles and scripts are embedded. No installation or build step is needed. External links and message delivery require internet access.
+The slideshow advances every six seconds and repeats. Use the arrows to review individual photographs. **Pause motion** stops the gallery and road traffic. **Play motion** restarts both. The page starts paused when the device requests reduced motion.
 
-## Publish with GitHub Pages
+## Publish on GitHub Pages
 
-1. Sign in to GitHub and [create a public repository](https://github.com/new) named `<username>.github.io`. For the account `Abhijnan-Maji`, use `Abhijnan-Maji.github.io`. If that repository already exists, open it instead.
-2. Upload `index.html` and `readme.md` directly to the root of the `main` branch. Keep the homepage filename lowercase. If the repository already has a README, replace its contents with this one to avoid duplicates.
-3. Commit the changes. In **Settings → Pages**, select **Deploy from a branch**, choose **main** and **/ (root)**, then select **Save**.
-4. Open the URL shown in Pages after deployment. Check the profile links, CV download and contact form.
+1. Create a public GitHub repository named `USERNAME.github.io`, substituting your account name. If creating a new repository, initialize it with a README so there is a main branch.
+2. Place `index.html` in the root of the main branch using the local editor described below or GitHub’s file upload. You can also upload `readme.md`. Keep `editor.html` on your own computer.
+3. In the repository, choose **Settings → Pages → Deploy from a branch → main → / (root) → Save**.
+4. Visit the address shown under Pages after deployment. Test the slideshow, CV download and contact form. Submit a test message and complete FormSubmit’s email activation if prompted.
 
-See the [GitHub Pages quickstart](https://docs.github.com/en/pages/quickstart).
+The public page includes a telephone number, email address, full CV and conference photographs of other people. Review these before publication. The contact form sends messages through FormSubmit.
 
-## Contact and privacy
+## Edit without writing HTML
 
-Publishing makes the phone number, email address and full embedded CV public. Review all three before uploading.
+Open the separate **editor.html** file from your computer in a browser. The editor recognizes specific commands locally. It uses no AI service and cannot interpret arbitrary design requests.
 
-The form posts to FormSubmit using the IIT Roorkee email address. Send a test message from the published site, follow the activation email and send another test to confirm delivery. If the address changes, update both the form action and email links.
+### First installation
 
-## Update the portfolio
+1. Choose the downloaded `index.html` under **Local index.html**.
+2. Expand **Connect to GitHub**. Verify the owner, repository and branch before proceeding.
+3. In [GitHub’s fine-grained token settings](https://github.com/settings/personal-access-tokens/new), select the correct owner and only the portfolio repository. Set a short expiration and grant **Contents → Read and write**. Leave other optional permissions off.
+4. Paste the token only into the local editor’s password field. Never send it by chat or put it in the repository. The editor uses it for requests to GitHub’s API and does not write it into the exported site.
+5. Review the preview and choose **Publish to GitHub**. If you have an older portfolio, confirm replacement only after checking for changes you need to keep. The editor commits the whole page. Pages deployment runs separately.
+6. Select **Forget token** when finished. Revoke the token in GitHub settings if it is no longer needed.
 
-- Edit the relevant section of `index.html` and adjust the publication totals when adding papers.
-- To replace the portrait or CV, update the JPEG or PDF data URL. Alternatively, use a relative path such as `./headshot.jpg` or `./cv.pdf` and upload that file alongside the page.
-- Preview the changes locally and commit the revised files to the publishing branch.
+### Future changes
 
-## Assets
+Always start with **Open GitHub version** to load the latest published source. Send one command at a time. Replace the examples with your own information.
 
-The site uses system fonts and original inline SVG illustrations. No external icon package or web font is bundled. The roundabout drawing illustrates possible paths and is not a measured traffic recording.
+- `Set tagline to I read, learn, code, write, and 🔄`
+- `Set research title to Proactive safety assessment at roundabouts`
+- `Set caption 1 to Presenting my research at IIT Roorkee.`
+- `Replace "existing phrase" with "new phrase"`
+- `Add award: Year and award title | Description`
+- `Add publication: Authors (year) | Paper title | Journal | DOI`
+- `Add conference: Complete citation and presentation status`
+- `Undo`
+
+Review the draft and select **Publish to GitHub**. The editor handles the commit. If someone changed the online file, save a local copy of your draft, reopen the latest version and reapply your edits. Branch protection or insufficient permissions may prevent publishing. Use **Download index.html** to save a draft without publishing. Unsaved edits disappear when the editor closes.
+
+## Photo credits and maintenance
+
+The conference photographs were supplied by Abhijnan Maji and feature TRB, WCTR, RSS, CTRG, TIPCE, EASTS and the Safe System workshop at NIT Warangal. The portrait comes from his LinkedIn profile. The page uses system fonts and original SVG artwork.
+
+Use **Conference gallery** in the editor to add photos or replace the gallery. Select your photos, assign an event and caption to each, then apply the changes. Use **Change a journal cover** to add or replace cover images for individual publications. Preview the downloaded draft before publishing. To change the portrait, replace the JPEG data URL on the image with class `photo`. The slides use class `slide`. The CV is embedded in the download link as a PDF data URL.
+
+
+## Publication images
+
+General journal covers identify the publication and may represent other issues. The Transportation Research Record images correspond to volume 2679, issues 10 and 12. Canadian Journal of Civil Engineering uses its journal artwork. The EASTS and European Transport papers show their first pages. The publisher and rights holder retain their respective rights.
+
+Sources include [Elsevier](https://www.sciencedirect.com/), [Springer](https://link.springer.com/journal/40890), [SAGE](https://journals.sagepub.com/home/trr), [Bina Marga library](https://binamarga.pu.go.id/perpustakaan/), [Canadian Science Publishing](https://cdnsciencepub.com/journal/cjce), [J-STAGE](https://www.jstage.jst.go.jp/article/easts/16/0/16_PP4059/_article/-char/en) and [European Transport](https://istiee.unict.it/issues/88-2022).
